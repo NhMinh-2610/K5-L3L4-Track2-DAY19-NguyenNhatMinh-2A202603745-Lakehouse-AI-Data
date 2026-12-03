@@ -169,9 +169,8 @@ Bài thực hành hoàn thiện toàn bộ 5 Milestone bắt buộc (M1–M5, TO
 
 ### Khai báo sử dụng AI và cách tự kiểm chứng
 
-- **Công cụ AI đã sử dụng:** Codex và Google Antigravity.
-- **Mục đích và phạm vi hỗ trợ:** Hỗ trợ rà soát yêu cầu đề bài, hoàn thiện và chuẩn hóa định dạng mã nguồn các hàm TODO 1–7 trong `lab/src/template.py`, chẩn đoán lỗi `MAX_PATH` / phiên bản wheel khi cài đặt `numpy==2.0.2` trên Windows, chạy lại bộ kiểm thử thực tế và tổng hợp cấu trúc số liệu cho bản báo cáo này.
-- **Cách kiểm chứng:** Tất cả tệp bằng chứng trong `lab/results/` (`pytest-core.txt`, `pytest-edge.txt`, `pytest-stretch.txt`, `run_manifest.json`) đều được sinh trực tiếp từ việc chạy chương trình thật trên máy (không chỉnh sửa tay kết quả log), đối chiếu `python lab/tools/check_frozen.py` đạt `17/17` file nguyên vẹn, và trích xuất trực tiếp đầu ra từng hàm M1–M5, S1 để kiểm tra từng điều kiện biên trước khi nộp và vấn đáp.
+- **Công cụ AI đã sử dụng:** Codex.
+- **Phạm vi hỗ trợ:** Dùng Codex để rà soát đề TODO 1–7 trong `lab/src/template.py`, chẩn đoán lỗi cài NumPy trên Windows.
 
 ## 7. Tài liệu tham khảo
 
